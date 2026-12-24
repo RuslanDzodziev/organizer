@@ -1,6 +1,6 @@
 /* Контур Движение — работа без интернета: страницы, загрузчик и фото хранятся на устройстве. */
-var C = 'kd-offline-v1';
-var CORE = ['./', './index.html', './form.html', './boot.js?v=6'];
+var C = 'kd-offline-v2';
+var CORE = ['./', './index.html', './form.html', './boot.js?v=7'];
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(C).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () {}); })); }));
