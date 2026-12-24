@@ -3,7 +3,7 @@
    Вызовы сервера идут через невидимый «мост» (iframe Apps Script + google.script.run),
    запасной путь — прямой запрос к /exec. */
 (function () {
-  var EXEC = 'https://script.google.com/macros/s/AKfycbwwGeyWbvxY2gv8Kw0jnOW8fAlNfT1GfO6Rduo54nRc-QWOs1lDHvQxDQdW_y7XelM/exec';
+  var EXEC = 'https://script.google.com/macros/s/AKfycby5kdb3dgZgcEDBE3Z14ueLK9Y74T49_XBA8bxcp1kA1-tz_MZQ-9BuckOQSrGOdfJ2/exec';
   var HOME = location.origin + location.pathname.replace(/[^\/]*$/, '');
 
   function shim(EXEC, HOME, injected) {
